@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertigo Sport – Magasins de sport en Pays de la Loire (Angers, Nantes, Le Mans...)</title>
+<meta name="description" content="Vertigo Sport : 6 magasins de sport en Pays de la Loire. Running, fitness, sports collectifs, location de matériel outdoor. Vérifiez le stock avant de vous déplacer.">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportingGoodsStore","name":"Vertigo Sport Angers","url":"https://vertigo-sport.fr/magasins/angers","address":{"@type":"PostalAddress","addressLocality":"Angers","postalCode":"49000","addressCountry":"FR"}}
+</script>
+</head>
+<body data-page="accueil">
+<main id="contenu">
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Votre équipement de sport, disponible près de chez vous</h1>
+    <p>Vérifiez le prix et le stock dans nos 6 magasins avant de vous déplacer, et réservez votre matériel de location en ligne.</p>
+    <form action="catalogue.html" method="get" role="search">
+      <label for="home-q" class="skip" style="position:static;position:absolute;left:-999px">Rechercher un article</label>
+      <input type="search" id="home-q" name="q" placeholder="Chaussures de running, tente, haltères...">
+      <button class="btn alt" type="submit">Voir la disponibilité</button>
+    </form>
+    <p class="hint">Stock actualisé toutes les 5 minutes depuis nos magasins.</p>
+    <div class="kpis">
+      <div><strong>6</strong>magasins en Pays de la Loire</div>
+      <div><strong>4</strong>univers : running, fitness, collectifs, location</div>
+      <div><strong>&lt; 5 min</strong>de décalage maximum sur le stock</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="dispo-t">
+  <div class="wrap">
+    <p class="eyebrow">En ce moment</p>
+    <h2 id="dispo-t">Disponible dans nos magasins</h2>
+    <ul class="grid g4" id="featured" style="padding:0;margin:0"></ul>
+    <p style="margin-top:20px"><a class="btn" href="catalogue.html">Voir tout le catalogue</a></p>
+  </div>
+</section>
+
+<section class="block grey" id="location" aria-labelledby="loc-t">
+  <div class="wrap news">
+    <div>
+      <p class="eyebrow">Location outdoor</p>
+      <h2 id="loc-t">Réservez en ligne, retirez en magasin</h2>
+      <p>Tente, VTT, paddle, raquettes à neige : choisissez votre matériel, votre magasin et vos dates. Le magasin confirme par e-mail, le retrait et le paiement se font sur place.</p>
+      <a class="btn alt" href="catalogue.html?cat=Location%20outdoor">Voir le matériel de location</a>
+    </div>
+    <ol style="margin:0;padding-left:20px;line-height:2">
+      <li>Je crée mon compte (plus de 18 ans)</li>
+      <li>Je choisis le matériel, le magasin et les dates</li>
+      <li>Je reçois la confirmation par e-mail</li>
+      <li>Je retire et je paie en magasin</li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="magasins" aria-labelledby="mag-t">
+  <div class="wrap">
+    <p class="eyebrow">Nos magasins</p>
+    <h2 id="mag-t">6 magasins en Pays de la Loire</h2>
+    <div class="grid g3" id="stores"></div>
+    <p class="small" style="margin-top:12px">En production : une page par magasin (adresse, horaires, plan d'accès, téléphone), avec la ville dans le titre pour le référencement local. Adresses et horaires de cette maquette fictifs.</p>
+  </div>
+</section>
+
+<section class="block grey" id="blog" aria-labelledby="blog-t">
+  <div class="wrap">
+    <p class="eyebrow">Conseils et actualités</p>
+    <h2 id="blog-t">Le blog de nos vendeurs</h2>
+    <div class="grid g3">
+      <article class="card"><div class="ph c-Running" role="img" aria-label="Emplacement photo"><span>Running</span></div><div class="body"><h3>Bien choisir ses chaussures de running</h3><p class="small" style="margin:0">Pas à pas avec nos vendeurs d'Angers : amorti, drop, terrain.</p><p class="actions"><a href="#">Lire l'article</a></p></div></article>
+      <article class="card"><div class="ph c-Location" role="img" aria-label="Emplacement photo"><span>Outdoor</span></div><div class="body"><h3>Préparer sa première rando en autonomie</h3><p class="small" style="margin:0">La liste du matériel à louer ou à acheter avant de partir.</p><p class="actions"><a href="#">Lire l'article</a></p></div></article>
+      <article class="card"><div class="ph c-Collectifs" role="img" aria-label="Emplacement photo"><span>Événement</span></div><div class="body"><h3>Les courses à ne pas manquer près de chez vous</h3><p class="small" style="margin:0">Calendrier des événements sportifs de nos 6 villes.</p><p class="actions"><a href="#">Lire l'article</a></p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="nl-t">
+  <div class="wrap news">
+    <div>
+      <p class="eyebrow">Lettre d'information</p>
+      <h2 id="nl-t">Conseils et offres, sans spam</h2>
+      <p>Désinscription en un clic depuis chaque message.</p>
+    </div>
+    <form onsubmit="event.preventDefault();VS.toast('Maquette : inscription simulée');">
+      <label for="nl-mail"><strong>Votre e-mail</strong></label>
+      <input type="email" id="nl-mail" required autocomplete="email">
+      <div class="chk" style="display:flex;gap:8px;align-items:flex-start;margin-bottom:10px">
+        <input type="checkbox" id="nl-ok" required style="margin-top:5px"><label for="nl-ok" style="font-size:.92rem">J'accepte de recevoir la lettre d'information de Vertigo Sport. (case non cochée par défaut)</label>
+      </div>
+      <button class="btn" type="submit">Je m'inscris</button>
+      <p class="small">Vertigo Sport traite votre e-mail pour vous envoyer sa lettre, avec votre consentement. Conservation : 3 ans après le dernier contact. Droits d'accès et de suppression : rgpd@vertigo-sport.fr. <a href="mentions-legales.html#donnees">Politique de confidentialité</a></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<script src="data/gestock.js"></script>
+<script src="js/app.js"></script>
+<script>
+(function(){
+  var D = window.GESTOCK;
+  var feat = D.articles.filter(function(a){ return !a.location && Object.keys(a.stock).filter(function(k){return a.stock[k]>3;}).length >= 4; }).slice(0,4);
+  document.getElementById('featured').innerHTML = feat.map(function(a){
+    var n = Object.keys(a.stock).filter(function(k){return a.stock[k]>0;}).length;
+    return '<li class="card" style="list-style:none"><div class="ph '+VS.catClass(a.categorie)+'" role="img" aria-label="Emplacement photo : '+a.libelle+'"><span>'+a.categorie+'</span></div>'+
+      '<div class="body"><span class="ref">Réf. '+a.ref+'</span><h3>'+a.libelle+'</h3><div class="price">'+VS.euro(a.prix)+'</div>'+
+      '<span class="stock ok">Disponible dans '+n+' magasins</span>'+
+      '<div class="actions"><a class="btn ghost sm" href="catalogue.html?q='+encodeURIComponent(a.ref)+'">Voir le stock</a></div></div></li>';
+  }).join('');
+  var addr = {angers:'15 rue du Commerce',nantes:'8 rue des Halles','le-mans':'22 avenue du Parc',cholet:'5 place du Marché','la-roche':'31 rue de la Gare',saumur:'12 quai du Port'};
+  var cp = {angers:'49000',nantes:'44000','le-mans':'72000',cholet:'49300','la-roche':'85000',saumur:'49400'};
+  document.getElementById('stores').innerHTML = D.magasins.map(function(m){
+    return '<div class="card store">'+(m.note?'<span class="tag">'+m.note+'</span>':'')+'<h3>Vertigo Sport '+m.ville+'</h3>'+
+      '<p>'+addr[m.id]+', '+cp[m.id]+' '+m.ville.replace('La Roche-sur-Yon','La Roche-sur-Yon')+'</p><p>Lun-sam : 9h30-19h00</p><p>02 00 00 00 0'+(D.magasins.indexOf(m)+1)+'</p>'+
+      '<p style="margin-top:10px"><a href="catalogue.html?magasin='+m.id+'">Voir le stock de ce magasin</a></p></div>';
+  }).join('');
+})();
+</script>
+</body>
+</html>

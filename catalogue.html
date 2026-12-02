@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue : stock et prix par magasin | Vertigo Sport</title>
+<meta name="description" content="Consultez le prix et la disponibilité en temps quasi réel de nos articles de sport dans les 6 magasins Vertigo Sport en Pays de la Loire.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="catalogue">
+<main id="contenu">
+  <div class="page-head"><div class="wrap">
+    <div class="crumbs"><a href="index.html">Accueil</a> › Catalogue</div>
+    <h1>Catalogue : prix et stock par magasin</h1>
+    <p style="margin:0;color:var(--muted)">Vérifiez la disponibilité avant de vous déplacer, et réservez votre matériel de location avec retrait en magasin.</p>
+  </div></div>
+
+  <div class="wrap layout">
+    <aside class="filters" aria-label="Filtres du catalogue">
+      <form id="filters" onsubmit="return false">
+        <label for="f-q">Recherche</label>
+        <input type="search" id="f-q" placeholder="Nom ou référence">
+        <label for="f-cat">Catégorie de sport</label>
+        <select id="f-cat"><option value="">Toutes les catégories</option></select>
+        <label for="f-mag">Magasin</label>
+        <select id="f-mag"><option value="">Tous les magasins</option></select>
+        <label for="f-prix">Prix maximum : <output id="f-prix-val">200 €</output></label>
+        <input type="range" id="f-prix" min="10" max="200" step="5" value="200">
+        <fieldset><legend>Disponibilité</legend>
+          <div class="chk"><input type="checkbox" id="f-dispo"><label for="f-dispo" style="margin:0;font-weight:400">En stock uniquement</label></div>
+        </fieldset>
+        <button type="button" class="btn ghost sm" id="f-reset" style="margin-top:14px;width:100%">Réinitialiser</button>
+      </form>
+    </aside>
+
+    <section aria-labelledby="res-t">
+      <div class="sync" role="note">
+        <div><strong>Stock mis à jour le <span id="sync-date"></span></strong><br>
+        Données lues dans GESTOCK et actualisées toutes les 5 minutes.</div>
+      </div>
+      <div class="result-bar">
+        <h2 id="res-t" style="margin:0;font-size:1.1rem"><span id="count" aria-live="polite"></span></h2>
+        <label>Trier par
+          <select id="f-sort"><option value="nom">Nom</option><option value="prix-asc">Prix croissant</option><option value="prix-desc">Prix décroissant</option></select>
+        </label>
+      </div>
+      <ul class="grid g4" id="list" style="padding:0;margin:0"></ul>
+
+      <details class="tech">
+        <summary>Vue développeur : comment la page exploite les données (maquette)</summary>
+        <pre id="tech-req"></pre>
+        <p class="small">Les visiteurs lisent la base du site, copie de GESTOCK : aucune requête ne part vers GESTOCK à chaque affichage. Les données de cette maquette sont fictives (fichier <code>data/gestock.js</code>).</p>
+      </details>
+    </section>
+  </div>
+</main>
+
+<dialog id="resa" aria-labelledby="resa-h">
+  <form id="resa-form" method="dialog">
+    <h2 id="resa-h" style="font-size:1.2rem">Réserver : <span id="resa-title"></span></h2>
+    <label for="resa-mag">Magasin de retrait</label>
+    <select id="resa-mag"></select>
+    <label for="resa-date">Date de retrait</label>
+    <input type="date" id="resa-date" required>
+    <label for="resa-dur">Durée</label>
+    <select id="resa-dur"><option>1 jour</option><option>2 jours</option><option>3 jours</option><option>1 semaine</option></select>
+    <p class="note">Connexion à votre compte client requise (réservé aux plus de 18 ans). Le magasin valide votre demande, vous recevez une confirmation par e-mail. Retrait et paiement en magasin.</p>
+    <p class="small">Vos données servent uniquement à traiter la réservation. <a href="mentions-legales.html#donnees">Politique de confidentialité</a></p>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+      <button type="button" class="btn ghost" id="resa-cancel">Annuler</button>
+      <button type="submit" class="btn alt">Envoyer la demande</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="data/gestock.js"></script>
+<script src="js/app.js"></script>
+<script src="js/catalogue.js"></script>
+</body>
+</html>
