@@ -16,7 +16,6 @@
 
   var header =
     '<a class="skip" href="#contenu">Aller au contenu</a>' +
-    '<div class="mq"><b>MAQUETTE</b> · Projet Vertigo Sport – DigitalCraft · données et textes fictifs, non contractuels</div>' +
     '<header class="site"><div class="wrap bar">' +
     '<a class="logo" href="index.html" aria-label="Vertigo Sport, accueil"><i aria-hidden="true"></i>VERTIGO SPORT</a>' +
     '<nav class="main" aria-label="Navigation principale"><ul>' + navHtml + '</ul></nav>' +
